@@ -32,6 +32,7 @@ class _FieldVisitsAppState extends State<FieldVisitsApp> {
   @override
   Widget build(BuildContext context) => MaterialApp(
     title: 'Field Visits',
+    debugShowCheckedModeBanner: false,
     theme: ThemeData(
       colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF12584D)),
       scaffoldBackgroundColor: const Color(0xFFF6F8F4),

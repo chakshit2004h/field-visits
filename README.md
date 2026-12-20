@@ -32,7 +32,7 @@ flutter analyze
 flutter test
 ```
 
-The tests use a temporary SQLite database. They cover persistence across reopening and automatic retry after failure, with the status remaining pending until acknowledgment.
+The tests use a temporary SQLite database. They cover persistence across reopening and automatic retry after failure, with the status remaining pending until acknowledgment. The airplane-mode walkthrough was verified on an Android 36 emulator.
 
 ## What I’d change next
 
